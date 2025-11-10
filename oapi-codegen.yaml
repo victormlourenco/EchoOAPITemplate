@@ -1,0 +1,12 @@
+generate:
+  models:
+    package: api
+    generate: models
+    output: api/models.gen.go
+  server:
+    package: api
+    generate: chi-server
+    output: api/server.gen.go
+    import-mapping:
+      openapi.yaml: github.com/victorlourenco/echo-oapi-template/openapi.yaml
+
